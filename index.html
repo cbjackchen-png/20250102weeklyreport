@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025/12/29 ~ 2026/01/02 金融市場週報｜2026開門紅與委內瑞拉變局</title>
+    <meta name="description" content="2025/12/29 ~ 2026/01/02 金融市場週報｜2026開門紅與委內瑞拉變局">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        .main-title { font-size: 3.125rem; }
+        .sub-title, .date-range-header { font-size: 2.415rem; }
+        h2 { font-size: 1.2rem; }
+        h3.table-title { font-size: 1.125rem; }
+        p, td, li, thead th { font-size: 1rem; }
+        .gradient-text { background: linear-gradient(to right, #4f46e5, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .structured-analysis ul { list-style-position: inside; }
+        .structured-analysis li { margin-bottom: 0.5rem; }
+        .text-up { color: #ef4444; }
+        .text-down { color: #22c55e; }
+        .heatmap-keyword-text { font-weight: 700; font-size: 1.1rem; color: white; }
+        .date-range { font-size: 0.8rem; font-weight: 400; }
+        @media (max-width: 768px) {
+            .main-title { font-size: 1.8rem; }
+            .sub-title, .date-range-header { font-size: 1.3225rem; }
+            h2, h3.table-title, p, td, li, thead th { font-size: 1.2rem; }
+            .heatmap-keyword-text { font-size: 1.3rem; }
+            .date-range { font-size: 1rem; }
+        }
+        #downloadBtn { position: fixed; bottom: 2rem; right: 2rem; z-index: 50; }
+        
+        /* 導覽按鈕樣式 */
+        .nav-button {
+            background-color: transparent; 
+            color: #1e293b; 
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 0.875rem;
+            white-space: nowrap;
+            border: 1px solid #cbd5e1; 
+        }
+        .nav-button:hover {
+            background-color: #f1f5f9; 
+            border-color: #94a3b8;
+        }
+        
+        .nav-container {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            display: flex;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            justify-content: flex-start;
+            gap: 0.5rem;
+            padding: 0.75rem 0.5rem;
+            margin-bottom: 3rem;
+            background-color: rgba(248, 250, 252, 0.95);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        .content-bold {
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+    <button id="downloadBtn" class="bg-indigo-600 text-white font-bold py-3 px-5 rounded-full shadow-lg hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-all duration-300 ease-in-out flex items-center">
+        <i class="fa-solid fa-download mr-2"></i><span>下載週報</span>
+    </button>
+    <div class="container mx-auto max-w-5xl p-4 md:p-8">
+        <header class="text-center mb-12">
+            <h1 class="main-title font-bold gradient-text">金融市場週報</h1>
+            <p class="date-range-header font-semibold gradient-text mt-2">2025/12/29 ~ 2026/01/02</p>
+            <p class="sub-title font-semibold text-blue-600 mt-2">2026開門紅與委內瑞拉變局</p>
+        </header>
+        <!-- 章節導覽列 -->
+        <nav class="nav-container">
+            <a href="#market-pulse" class="nav-button">市場脈動</a>
+            <a href="#us-stock-checkup" class="nav-button">美股健檢</a>
+            <a href="#us-stock-structure" class="nav-button">美股剖析</a>
+            <a href="#macro-bonds" class="nav-button">總經美債</a>
+            <a href="#commodities-market" class="nav-button">能源商品</a>
+            <a href="#tw-stock-analysis" class="nav-button">台股解析</a>
+            <a href="#twd-usd-analysis" class="nav-button">台幣美元</a>
+            <a href="#industry-outlook" class="nav-button">產業展望</a>
+            <a href="#weekly-outlook" class="nav-button">未來展望</a>
+            <a href="#weekly-calendar" class="nav-button">未來行事曆</a>
+        </nav>
+        <main class="space-y-12">
+            <!-- 1. 市場脈動 -->
+            <article id="market-pulse" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-sky-600 flex items-center"><i class="fa-solid fa-chart-line mr-3"></i><strong>市場脈動</strong></h2>
+                
+                <!-- 上半部：熱度條與每日回顧 -->
+                <div class="mt-4 border-t border-slate-200 pt-4 md:grid md:grid-cols-2 md:gap-8">
+                    <div>
+                        <h3 class="table-title font-semibold text-slate-700 mb-4">新聞關鍵字熱度條</h3>
+                        <div class="space-y-3">
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-red-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 100%"><span class="heatmap-keyword-text">2026開門紅</span><span class="heatmap-keyword-text">100%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-orange-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 95%"><span class="heatmap-keyword-text">委內瑞拉變天</span><span class="heatmap-keyword-text">95%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-amber-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 90%"><span class="heatmap-keyword-text">CES登場</span><span class="heatmap-keyword-text">90%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-yellow-400 h-8 rounded-full flex items-center justify-between px-4" style="width: 85%"><span class="heatmap-keyword-text">費半強彈</span><span class="heatmap-keyword-text">85%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-lime-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 80%"><span class="heatmap-keyword-text">非農就業</span><span class="heatmap-keyword-text">80%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-lime-600 h-8 rounded-full flex items-center justify-between px-4" style="width: 75%"><span class="heatmap-keyword-text">SpaceX IPO</span><span class="heatmap-keyword-text">75%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-green-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 70%"><span class="heatmap-keyword-text">黃金回檔</span><span class="heatmap-keyword-text">70%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-emerald-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 65%"><span class="heatmap-keyword-text">巴菲特卸任</span><span class="heatmap-keyword-text">65%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-teal-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 60%"><span class="heatmap-keyword-text">川普提名Fed主席</span><span class="heatmap-keyword-text">60%</span></div>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-8 flex items-center">
+                                <div class="bg-cyan-500 h-8 rounded-full flex items-center justify-between px-4" style="width: 55%"><span class="heatmap-keyword-text">Google TPU</span><span class="heatmap-keyword-text">55%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 md:mt-0">
+                        <h3 class="table-title font-semibold text-slate-700 mb-4">上週關鍵事件回顧</h3>
+                        <div class="structured-analysis space-y-4">
+                            <p><strong>週一 (12/29) ~ 週三 (12/31):</strong> <strong>年末觀望與封關。</strong> 2025 年最後三個交易日，市場交投清淡，主要指數高檔震盪。投資人進行年末資產配置調整，為 2026 年佈局。</p>
+                            <p><strong>週四 (01/01):</strong> <strong>元旦休市。</strong> 全球主要金融市場休市一日。</p>
+                            <p><strong>週五 (01/02):</strong> <strong>2026 開門紅與科技股狂歡。</strong> 新年首個交易日，中韓科技股率先以驚艷漲勢打響第一槍，美股晶片板塊接棒大漲。費半飆升 4.01%，美光 (+10%) 與 ASML (+7%) 表現搶眼。市場對 CES 展與 AI 需求抱持高度期待，標普 500 收高 0.19%。</p>
+                            <p class="text-sm text-gray-500 mt-2 border-t pt-2"><strong>週末突發 (01/03-01/04):</strong> <strong>美國對委內瑞拉動武。</strong> 川普政府悍然對委內瑞拉發動軍事行動，逮捕總統馬杜洛並押送至紐約。此舉挑戰《聯合國憲章》，意在重塑西半球霸權並掌控石油資源，為下週市場投下巨大變數。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 本週市場總覽 -->
+                <div class="mt-8 bg-slate-50 p-5 rounded-lg border border-slate-200">
+                    <h3 class="text-lg font-bold text-slate-800 mb-3 flex items-center"><i class="fa-solid fa-newspaper mr-2 text-blue-600"></i>本週市場總覽 (Market Overview)</h3>
+                    <p class="text-slate-700 leading-relaxed mb-3">
+                        <span class="font-bold">2026 驚艷開局，科技股打響「開門紅」：</span>隨著週五中韓科技股以驚艷漲勢領軍，全球資本市場在 2026 年迎來了強勢開局。美股首個交易日費半指數大漲 4%，反映交易員對新年行情的激情已被點燃。市場焦點鎖定即將登場的 CES 2026 科技大展，以及 AI 邊緣運算新品帶來的換機潮。
+                    </p>
+                    <p class="text-slate-700 leading-relaxed mb-3">
+                        <span class="font-bold">就業數據與降息路徑的博弈：</span>對於一直衝擊 7000 點未果的標普 500 指數而言，下週的 12 月非農就業報告將是關鍵。鑑於此前就業數據轉冷（10 月減少 10.5 萬人），若勞動力市場頹勢擴大，將迫使 Fed 進行更大幅度的降息（目前市場預期本輪週期還有兩次 25 基點降息）。此外，川普預計將在 1 月宣佈新任 Fed 主席人選，這增添了政策面的不確定性。
+                    </p>
+                    <p class="text-slate-700 leading-relaxed mb-3">
+                        <span class="font-bold">地緣政治黑天鵝：委內瑞拉變天：</span>本週末最大的震撼彈莫過於美國罕見對委內瑞拉動武，並直接逮捕總統馬杜洛。川普此舉挑戰了《聯合國憲章》，意在重塑西半球霸權並掌控石油資源。雖然短期內主要石油設施未受創，但拉美局勢的動盪與國際社會的反應，將成為下週市場（特別是油價與避險資產）的關鍵變數。
+                    </p>
+                    <p class="text-slate-700 leading-relaxed">
+                        <span class="font-bold">展望下週：</span>市場將迎來新年第一個完整交易週。投資人將聚焦三大主軸：一是 CES 展上的 AI 新品（家居機器人、AI 眼鏡）能否延續科技股熱度；二是美國非農數據對降息預期的指引；三是委內瑞拉局勢的後續發展。在科技大秀與地緣政治的交織下，市場波動恐將加劇。
+                    </p>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 3. 美股健檢報告 -->
+            <article id="us-stock-checkup" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-sky-500 flex items-center"><i class="fa-solid fa-heart-pulse mr-3"></i><strong>美股健檢報告</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto mb-8">
+                        <h3 class="table-title font-semibold text-slate-700 mb-4 text-center">美國主要指數行情 (截至 01/02)</h3>
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="border-b border-slate-300">
+                                    <th class="py-3 px-2 font-semibold">指數名稱</th>
+                                    <th class="py-3 px-2 font-semibold">最新收盤價</th>
+                                    <th class="py-3 px-2 font-semibold">日漲跌</th>
+                                    <th class="py-3 px-2 font-semibold">五日漲跌 (12/26~01/02)</th>
+                                    <th class="py-3 px-2 font-semibold">月漲跌 (12/02~01/02)</th>
+                                    <th class="py-3 px-2 font-semibold">年初至今 (12/31~01/02)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4 px-2">道瓊工業指數</td>
+                                    <td class="py-4 px-2">48,382.39</td>
+                                    <td class="py-4 px-2 text-up">+0.66%</td>
+                                    <td class="py-4 px-2 text-down">-0.67%</td>
+                                    <td class="py-4 px-2 text-up">+2.31%</td>
+                                    <td class="py-4 px-2 text-up">+0.66%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4 px-2">標普500</td>
+                                    <td class="py-4 px-2">6,858.47</td>
+                                    <td class="py-4 px-2 text-up">+0.19%</td>
+                                    <td class="py-4 px-2 text-down">-1.03%</td>
+                                    <td class="py-4 px-2 text-up">+0.67%</td>
+                                    <td class="py-4 px-2 text-up">+0.19%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4 px-2">那斯達克</td>
+                                    <td class="py-4 px-2">23,235.63</td>
+                                    <td class="py-4 px-2 text-down">-0.03%</td>
+                                    <td class="py-4 px-2 text-down">-1.52%</td>
+                                    <td class="py-4 px-2 text-down">-0.17%</td>
+                                    <td class="py-4 px-2 text-down">-0.03%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4 px-2">費城半導體</td>
+                                    <td class="py-4 px-2">7,367.47</td>
+                                    <td class="py-4 px-2 text-up">+4.01%</td>
+                                    <td class="py-4 px-2 text-up">+2.22%</td>
+                                    <td class="py-4 px-2 text-up">+4.94%</td>
+                                    <td class="py-4 px-2 text-up">+4.01%</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-2">羅素2000</td>
+                                    <td class="py-4 px-2">2,508.22</td>
+                                    <td class="py-4 px-2 text-up">+1.06%</td>
+                                    <td class="py-4 px-2 text-down">-1.03%</td>
+                                    <td class="py-4 px-2 text-up">+1.58%</td>
+                                    <td class="py-4 px-2 text-up">+1.06%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg structured-analysis">
+                        <p class="font-bold text-red-700">分析師洞察：</p>
+                        <ul class="list-disc mt-2">
+                            <li><span class="font-bold">衝擊 7000 點未果與開門紅：</span>標普 500 指數自去年 10 月底以來一直試圖衝擊 7000 點大關，但屢攻不下。本週五雖有開門紅小漲 0.19%，但那指微跌，顯示市場在歷史高位附近的猶豫。然而，費半指數大漲 4% 是一個強烈的多頭訊號，暗示科技股仍是突破關卡的關鍵主力。</li>
+                            <li><span class="font-bold">就業數據定基調：</span>市場對下週五的非農數據極度敏感。若數據疲軟（如 10 月減少 10.5 萬人的趨勢延續），可能引發短暫的衰退擔憂，但也將確認 Fed 的降息路徑。若就業強勁，則 7000 點關卡可能在經濟軟著陸的樂觀情緒下被突破。</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 4. 美股收盤結構剖析 -->
+            <article id="us-stock-structure" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-red-600 flex items-center"><i class="fa-solid fa-chart-pie mr-3"></i><strong>美股收盤結構剖析</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto mb-8">
+                        <h3 class="table-title font-semibold text-slate-700 mb-4 text-center">標普500產業別週漲跌 (12/26-01/02)</h3>
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="border-b border-slate-300">
+                                    <th class="py-3 font-semibold">產業別</th>
+                                    <th class="py-3 font-semibold">指標 ETF</th>
+                                    <th class="py-3 font-semibold">週漲跌</th>
+                                    <th class="py-3 font-semibold">年初至今</th>
+                                    <th class="py-3 font-semibold">趨勢解讀</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">能源 (XLE)</td>
+                                    <td class="py-4">XLE</td>
+                                    <td class="py-4 text-up font-bold">+2.88%</td>
+                                    <td class="py-4 text-up font-bold">+2.10%</td>
+                                    <td class="py-4 text-left pl-4">委內瑞拉地緣風險升溫，油價走揚支撐能源股領漲。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">半導體 (XSD)</td>
+                                    <td class="py-4">XSD</td>
+                                    <td class="py-4 text-up font-bold">+1.55%</td>
+                                    <td class="py-4 text-up font-bold">+4.28%</td>
+                                    <td class="py-4 text-left pl-4">費半指數強勢，AI 硬體需求與 CES 題材持續發酵。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">公用事業 (XLU)</td>
+                                    <td class="py-4">XLU</td>
+                                    <td class="py-4 text-up font-bold">+0.86%</td>
+                                    <td class="py-4 text-up font-bold">+1.15%</td>
+                                    <td class="py-4 text-left pl-4">資金尋求高息避風港，對沖科技股波動風險。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">工業 (XLI)</td>
+                                    <td class="py-4">XLI</td>
+                                    <td class="py-4 text-up font-bold">+0.30%</td>
+                                    <td class="py-4 text-up font-bold">+1.84%</td>
+                                    <td class="py-4 text-left pl-4">製造業數據好壞參半，板塊維持區間整理。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">醫療保健 (XLV)</td>
+                                    <td class="py-4">XLV</td>
+                                    <td class="py-4 text-down font-bold">-0.19%</td>
+                                    <td class="py-4 text-up font-bold">+0.46%</td>
+                                    <td class="py-4 text-left pl-4">藥價政策不確定性影響，板塊表現平淡。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">必需消費 (XLP)</td>
+                                    <td class="py-4">XLP</td>
+                                    <td class="py-4 text-down font-bold">-0.55%</td>
+                                    <td class="py-4 text-up font-bold">+0.01%</td>
+                                    <td class="py-4 text-left pl-4">零售銷售數據疲軟，通膨降溫預期未提振消費股。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">通訊服務 (XLC)</td>
+                                    <td class="py-4">XLC</td>
+                                    <td class="py-4 text-down font-bold">-1.01%</td>
+                                    <td class="py-4 text-down font-bold">-1.18%</td>
+                                    <td class="py-4 text-left pl-4">科技巨頭面臨估值修正，廣告業務成長放緩疑慮。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">科技 (XLK)</td>
+                                    <td class="py-4">XLK</td>
+                                    <td class="py-4 text-down font-bold">-1.37%</td>
+                                    <td class="py-4 text-up font-bold">+0.23%</td>
+                                    <td class="py-4 text-left pl-4">軟體股拖累整體板塊，硬體強軟體弱分化明顯。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">金融 (XLF)</td>
+                                    <td class="py-4">XLF</td>
+                                    <td class="py-4 text-down font-bold">-1.44%</td>
+                                    <td class="py-4 text-up">+0.29%</td>
+                                    <td class="py-4 text-left pl-4">殖利率曲線倒掛擔憂再起，銀行股獲利了結。</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">非必需消費 (XLY)</td>
+                                    <td class="py-4">XLY</td>
+                                    <td class="py-4 text-down font-bold">-3.46%</td>
+                                    <td class="py-4 text-down font-bold">-0.89%</td>
+                                    <td class="py-4 text-left pl-4">Tesla 交車不如預期重挫，拖累整體循環性消費板塊。</td>
+                                    </tr>
+                            </tbody>
+                        </table>
+                        <p class="text-xs text-slate-500 mt-2 text-right">註：資料來源: Yahoo Finance & Market Summaries</p>
+                    </div>
+                    <div class="w-full p-4 bg-slate-50 rounded-lg">
+                        <img src="https://github.com/cbjackchen-png/market-update/blob/0829/images/0102.png?raw=true" alt="美股熱力圖" class="w-full h-auto rounded-md shadow-md" onerror="this.onerror=null;this.src='https://placehold.co/600x400/E2E8F0/475569?text=Heatmap+Not+Available';">
+                    </div>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg structured-analysis">
+                        <p class="font-bold text-red-700">分析師洞察：</p>
+                        <ul class="list-disc mt-2">
+                            <li><span class="font-bold">能源重返榮耀，消費遭受重擊：</span>本週最顯著的趨勢是能源 (XLE, +2.88%) 的強勢與非必需消費 (XLY, -3.46%) 的崩跌。委內瑞拉地緣政治升溫讓被遺忘的能源股重回資金懷抱，而 Tesla 的疲軟交車數據則引爆了對消費循環股的拋售潮。</li>
+                            <li><span class="font-bold">科技股內部大洗牌：</span>雖然費半 (XSD, +1.55%) 表現不俗，但整體科技板塊 (XLK, -1.37%) 卻是下跌的。這印證了「硬體強、軟體弱」的觀點。資金正從高本益比的軟體股撤出，集中火力攻擊具備 AI 實質貢獻的半導體與硬體設備。</li>
+                            <li><span class="font-bold">防禦板塊的微弱買盤：</span>公用事業 (XLU, +0.86%) 在震盪市況中發揮了避風港作用，顯示部分資金開始轉趨保守，尋求高息與低波動標的，這通常是市場進入修正或高檔震盪的前兆。</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 5. 總體經濟與美債 -->
+            <article id="macro-bonds" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-blue-600 flex items-center"><i class="fa-solid fa-landmark mr-3"></i><strong>總體經濟與美債</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="border-b border-slate-300">
+                                    <th class="py-3 font-semibold">名稱</th>
+                                    <th class="py-3 font-semibold">最新收盤/殖利率</th>
+                                    <th class="py-3 font-semibold">日漲跌</th>
+                                    <th class="py-3 font-semibold">五日漲跌 (12/26~01/02)</th>
+                                    <th class="py-3 font-semibold">月漲跌 (12/01~01/02)</th>
+                                    <th class="py-3 font-semibold">年初至今 (12/31~01/02)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">美國3月期殖利率</td>
+                                    <td class="py-4">3.53%</td>
+                                    <td class="py-4 text-down">-1.40 bps</td>
+                                    <td class="py-4 text-down">-1.00 bps</td>
+                                    <td class="py-4 text-down">-16.00 bps</td>
+                                    <td class="py-4 text-down">-1.40 bps</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">美國5年期殖利率</td>
+                                    <td class="py-4">3.74%</td>
+                                    <td class="py-4 text-up">+1.70 bps</td>
+                                    <td class="py-4 text-up">+4.20 bps</td>
+                                    <td class="py-4 text-up">+6.60 bps</td>
+                                    <td class="py-4 text-up">+1.70 bps</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">美國10年期殖利率</td>
+                                    <td class="py-4">4.19%</td>
+                                    <td class="py-4 text-up">+2.40 bps</td>
+                                    <td class="py-4 text-up">+5.10 bps</td>
+                                    <td class="py-4 text-up">+9.10 bps</td>
+                                    <td class="py-4 text-up">+2.40 bps</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">美國30年期殖利率</td>
+                                    <td class="py-4">4.86%</td>
+                                    <td class="py-4 text-up">+2.40 bps</td>
+                                    <td class="py-4 text-up">+4.40 bps</td>
+                                    <td class="py-4 text-up">+12.00 bps</td>
+                                    <td class="py-4 text-up">+2.40 bps</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">高收益債ETF(HYG)</td>
+                                    <td class="py-4">80.67</td>
+                                    <td class="py-4 text-up">+0.05%</td>
+                                    <td class="py-4 text-up">+0.09%</td>
+                                    <td class="py-4 text-up">+0.25%</td>
+                                    <td class="py-4 text-up">+0.05%</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">新興市場美元債ETF(EMB)</td>
+                                    <td class="py-4">96.30</td>
+                                    <td class="py-4 text-up">+0.02%</td>
+                                    <td class="py-4 text-down">-0.25%</td>
+                                    <td class="py-4 text-up">+0.29%</td>
+                                    <td class="py-4 text-up">+0.02%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg structured-analysis">
+                        <p class="font-bold text-red-700">分析師洞察：</p>
+                        <ul class="list-disc mt-2">
+                            <li><span class="font-bold">殖利率曲線熊市陡峭化：</span>本週美債市場呈現明顯的「熊陡」格局。短端 3 月期殖利率下跌，反映市場對 Fed 降息的預期（目前利率 3.5%~3.75%）；但長端 10 年與 30 年殖利率分別上彈 5.1bps 與 4.4bps，顯示市場對川普政策可能帶來的通膨反彈（關稅、地緣政治）保持警惕。</li>
+                            <li><span class="font-bold">風險思辨：新興市場債的壓力：</span>EMB 本週小跌 0.25%，與美股的強勢形成背離。這可能源於美元指數的回升 (+0.42%) 以及委內瑞拉局勢動盪對拉美資產的負面溢出效應。若美元持續走強，新興市場債券可能面臨資金外流壓力。</li>
+                            <li><span class="font-bold">前瞻觀點：非農數據定生死：</span>下週五的非農就業報告是債市的關鍵分水嶺。若數據顯示勞動市場進一步惡化（如新增就業低於預期），將壓低長債殖利率並確認 Fed 的寬鬆路徑；反之，若數據強勁，10 年期殖利率恐將再次挑戰 4.25% 關卡。</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 7. 能源與商品市場 -->
+            <article id="commodities-market" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-amber-600 flex items-center"><i class="fa-solid fa-fire-flame-simple mr-3"></i><strong>能源與商品市場</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="border-b border-slate-300">
+                                    <th class="py-3 font-semibold">商品</th>
+                                    <th class="py-3 font-semibold">最新價格</th>
+                                    <th class="py-3 font-semibold">日漲跌</th>
+                                    <th class="py-3 font-semibold">五日漲跌 (12/26~01/02)</th>
+                                    <th class="py-3 font-semibold">月漲跌 (12/01~01/02)</th>
+                                    <th class="py-3 font-semibold">年初至今 (12/31~01/02)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">WTI原油</td>
+                                    <td class="py-4">57.32</td>
+                                    <td class="py-4 text-down">-0.17%</td>
+                                    <td class="py-4 text-up">+1.02%</td>
+                                    <td class="py-4 text-down">-3.37%</td>
+                                    <td class="py-4 text-down">-0.17%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">布蘭特原油</td>
+                                    <td class="py-4">60.75</td>
+                                    <td class="py-4 text-down">-0.16%</td>
+                                    <td class="py-4 text-up">+0.18%</td>
+                                    <td class="py-4 text-down">-3.83%</td>
+                                    <td class="py-4 text-down">-0.16%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">黃金期貨</td>
+                                    <td class="py-4">4,329.60</td>
+                                    <td class="py-4 text-up">+0.09%</td>
+                                    <td class="py-4 text-down">-4.40%</td>
+                                    <td class="py-4 text-up">+2.13%</td>
+                                    <td class="py-4 text-up">+0.09%</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">基本金屬ETF (DBB)</td>
+                                    <td class="py-4">23.01</td>
+                                    <td class="py-4 text-up">+0.31%</td>
+                                    <td class="py-4 text-up">+0.61%</td>
+                                    <td class="py-4 text-up">+4.54%</td>
+                                    <td class="py-4 text-up">+0.31%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg structured-analysis">
+                        <p class="font-bold text-red-700">分析師洞察：</p>
+                        <ul class="list-disc mt-2">
+                            <li><span class="font-bold">黃金高檔劇烈回檔：</span>黃金本週出現罕見的重挫，五日跌幅達 4.40%。在經歷了 2025 年底的歷史性飆漲後，市場利用 2026 年初的風險偏好回升進行獲利了結。然而，隨著委內瑞拉地緣風險升溫，黃金的長線避險地位仍未動搖，短線修正或是再次佈局的良機。</li>
+                            <li><span class="font-bold">油價的地緣政治溢價：</span>WTI 原油本週上漲 1.02%，站上 57 美元。雖然全球需求疲軟的陰影仍在，但川普對委內瑞拉的軍事行動直接衝擊了供應端的預期。市場擔憂這可能引發更廣泛的拉美動盪，進而推升油價。</li>
+                            <li><span class="font-bold">基本金屬穩步墊高：</span>DBB ETF 本週上漲 0.61%，鋁價突破 3000 美元。這反映了市場對 2026 年中國經濟復甦（尤其是製造業與綠能建設）的押注。基本金屬正成為對沖通膨與押注經濟復甦的雙重工具。</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 8. 台股盤勢解析 -->
+            <article id="tw-stock-analysis" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-green-600 flex items-center"><i class="fa-solid fa-mountain-sun mr-3"></i><strong>台股盤勢解析</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto mb-8">
+                        <h3 class="table-title font-semibold text-slate-700 mb-4 text-center">亞洲主要股市行情 (截至 01/02)</h3>
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="border-b border-slate-300">
+                                    <th class="py-3 font-semibold">指數</th>
+                                    <th class="py-3 font-semibold">最新收盤價</th>
+                                    <th class="py-3 font-semibold">日漲跌</th>
+                                    <th class="py-3 font-semibold">五日漲跌</th>
+                                    <th class="py-3 font-semibold">月漲跌</th>
+                                    <th class="py-3 font-semibold">年初至今</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">台灣加權指數</td>
+                                    <td class="py-4">29,349.81</td>
+                                    <td class="py-4 text-up">+1.33%</td>
+                                    <td class="py-4 text-up">+2.78%</td>
+                                    <td class="py-4 text-up">+7.34%</td>
+                                    <td class="py-4 text-up">+1.33%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">日經225</td>
+                                    <td class="py-4">50,339.48</td>
+                                    <td class="py-4 text-down">-0.37%</td>
+                                    <td class="py-4 text-down">-0.15%</td>
+                                    <td class="py-4 text-up">+0.17%</td>
+                                    <td class="py-4 text-down">+0.00%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">香港恆生指數</td>
+                                    <td class="py-4">26,338.47</td>
+                                    <td class="py-4 text-up">+2.76%</td>
+                                    <td class="py-4 text-up">+2.01%</td>
+                                    <td class="py-4 text-up">+1.17%</td>
+                                    <td class="py-4 text-up">+2.76%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">韓國KOSPI</td>
+                                    <td class="py-4">4,309.63</td>
+                                    <td class="py-4 text-up">+2.27%</td>
+                                    <td class="py-4 text-up">+4.36%</td>
+                                    <td class="py-4 text-up">+9.93%</td>
+                                    <td class="py-4 text-up">+2.27%</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">印度SENSEX</td>
+                                    <td class="py-4">85,762.01</td>
+                                    <td class="py-4 text-up">+0.67%</td>
+                                    <td class="py-4 text-up">+0.85%</td>
+                                    <td class="py-4 text-up">+0.14%</td>
+                                    <td class="py-4 text-up">+0.64%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 -mt-6 text-right">資料來源: Yahoo Finance</p>
+                    <div class="overflow-x-auto mt-8">
+                        <h3 class="table-title font-semibold text-slate-700 mb-4 text-center">台股三大法人買賣超 (單位：新台幣億元)</h3>
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="border-b border-slate-300">
+                                    <th class="py-3 font-semibold">法人別</th>
+                                    <th class="py-3 font-semibold">近日增減</th>
+                                    <th class="py-3 font-semibold">近5日增減</th>
+                                    <th class="py-3 font-semibold">近20日增減</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">外資</td>
+                                    <td class="py-4 text-up">+120.18</td>
+                                    <td class="py-4 text-up">+336.14</td>
+                                    <td class="py-4 text-down">-511.33</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">投信</td>
+                                    <td class="py-4 text-down">-42.18</td>
+                                    <td class="py-4 text-down">-172.39</td>
+                                    <td class="py-4 text-down">-49.48</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">自營商</td>
+                                    <td class="py-4 text-up">+112.36</td>
+                                    <td class="py-4 text-up">+234.89</td>
+                                    <td class="py-4 text-up">+854.85</td>
+                                </tr>
+                                 <tr>
+                                    <td class="py-4 font-bold">總計</td>
+                                    <td class="py-4 text-up font-bold">+190.36</td>
+                                    <td class="py-4 text-up font-bold">+398.64</td>
+                                    <td class="py-4 text-up font-bold">+294.04</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-8 bg-slate-50 p-6 rounded-lg">
+                        <h3 class="table-title font-semibold text-slate-700 mb-4 text-center">台股技術面檢視 (TradingView 觀點)</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                            <div><p class="font-semibold text-slate-600">摘要</p><p class="text-2xl font-bold text-green-600 mt-1">強力買入</p></div>
+                            <div><p class="font-semibold text-slate-600">移動平均線</p><p class="text-sm text-slate-800 mt-2">指數跳空開高，站穩 29,300 點整數關卡，所有均線呈多頭排列，顯示多方力道強勁。</p></div>
+                            <div><p class="font-semibold text-slate-600">震盪指標</p><p class="text-sm text-slate-800 mt-2">KD 指標黃金交叉向上，RSI 進入高檔區但未背離，短線動能充沛，有利挑戰 3 萬點。</p></div>
+                        </div>
+                    </div>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg structured-analysis">
+                        <p class="font-bold text-red-700">分析師洞察：</p>
+                        <ul class="list-disc mt-2">
+                           <li><span class="font-bold">外資歸隊，2026 紅盤大漲：</span>台股在 2026 年首個交易日大漲 1.33%，收在 29,349 點。外資單日買超 120 億，近五日累計買超更達 336 億，顯示外資在假期後積極回補台股，尤其是權值電子股，成為推升指數的主力。</li>
+                           <li><span class="font-bold">焦點族群：AI 與車市雙引擎：</span>
+                               <ul class="list-none ml-4 text-sm mt-1">
+                                   <li><strong>AI 供應鏈：</strong>受惠於 CES 展前輝達與 AMD 的利多消息，台積電、聯發科等 AI 權值股表現強勢。Google TPU V7 的供應鏈（如博通概念股）亦值得留意。</li>
+                                   <li><strong>汽車板塊：</strong>12 月台灣車市銷售突破 4 萬台，全年銷售逾 40 萬台。和泰車等龍頭股受惠於換車潮與新車上市，業績展望樂觀。</li>
+                               </ul>
+                           </li>
+                           <li><span class="font-bold">前瞻觀點：</span>台股量能增溫，內外資同步偏多。在美股費半創高的帶動下，台股有望挑戰 3 萬點大關。操作上建議聚焦 1 月營收亮眼及 CES 題材股，避開位階過高且籌碼鬆動的個股。</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 9. 台幣與美元走勢 -->
+            <article id="twd-usd-analysis" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-cyan-600 flex items-center"><i class="fa-solid fa-dollar-sign mr-3"></i><strong>台幣與美元走勢</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-center">
+                            <thead>
+                                <tr class="border-b border-slate-300">
+                                    <th class="py-3 font-semibold">貨幣對</th>
+                                    <th class="py-3 font-semibold">最新匯價</th>
+                                    <th class="py-3 font-semibold">日漲跌</th>
+                                    <th class="py-3 font-semibold">五日漲跌</th>
+                                    <th class="py-3 font-semibold">月漲跌</th>
+                                    <th class="py-3 font-semibold">年初至今</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">美元指數</td>
+                                    <td class="py-4">98.43</td>
+                                    <td class="py-4 text-up">+0.16%</td>
+                                    <td class="py-4 text-up">+0.42%</td>
+                                    <td class="py-4 text-down">-0.98%</td>
+                                    <td class="py-4 text-up">+0.16%</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">美元兌台幣</td>
+                                    <td class="py-4">31.3580</td>
+                                    <td class="py-4 text-up">+0.1144元</td>
+                                    <td class="py-4 text-down">-0.2122元</td>
+                                    <td class="py-4 text-down">-0.0189元</td>
+                                    <td class="py-4 text-up">+0.1144元</td>
+                                </tr>
+                                <tr class="border-b border-slate-200">
+                                    <td class="py-4">歐元兌美元</td>
+                                    <td class="py-4">1.17</td>
+                                    <td class="py-4 text-down">-0.20%</td>
+                                    <td class="py-4 text-down">-0.53%</td>
+                                    <td class="py-4 text-up">+1.05%</td>
+                                    <td class="py-4 text-down">-0.20%</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4">美元兌日圓</td>
+                                    <td class="py-4">156.84</td>
+                                    <td class="py-4 text-up">+0.27%</td>
+                                    <td class="py-4 text-up">+0.48%</td>
+                                    <td class="py-4 text-up">+0.59%</td>
+                                    <td class="py-4 text-up">+0.27%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2 text-right">資料來源: Yahoo Finance</p>
+                    <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-6 rounded-lg structured-analysis">
+                        <p class="font-bold text-red-700">分析師洞察：</p>
+                        <ul class="list-disc mt-2">
+                           <li><span class="font-bold">美元指數低檔反彈：</span>美元指數本週上漲 0.42% 收在 98.43。雖然 Fed 降息預期仍在，但地緣政治（委內瑞拉、俄烏）的不確定性激發了部分避險買盤，支撐美元回升。</li>
+                           <li><span class="font-bold">台幣趨勢升值：</span>儘管單日小貶，但從五日線來看，台幣強升 0.2122 元至 31.3580。外資的大舉匯入買股是主要推手。隨著農曆年關將近，出口商拋匯需求可能進一步推升台幣。</li>
+                           <li><span class="font-bold">日圓仍顯疲弱：</span>美元兌日圓回升至 156.84。日本央行雖有升息意圖，但市場認為短期內大幅緊縮機率不高。只要美日利差維持在高檔，日圓恐難有大幅升值空間。</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 10. 產業多空展望 -->
+            <article id="industry-outlook" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-purple-600 flex items-center"><i class="fa-solid fa-industry mr-3"></i><strong>產業多空展望</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4 space-y-10">
+                    <!-- Google TPU Supply Chain -->
+                    <div>
+                        <h3 class="table-title font-bold text-slate-800 mb-4">Google TPU 供應鏈 (AVGO, 聯發科) - <span class="text-green-600">展望正向</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">技術革新</td><td class="p-3">Google TPU V7 Ironwood 採用先進的機櫃與 3D 互連架構，每個機櫃配置 64 顆 TPU，並引入液冷散熱。預估 2026 年產量達 310-320 萬顆。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">供應鏈受惠</td><td class="p-3">Broadcom (AVGO) 仍是主要 ASIC 合作夥伴，但聯發科潛在訂單可期（2027 年估達 100 萬顆）。光收發模組與 OCS 交換器需求也將倍增。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">分析觀點</td><td class="p-3"><a href="https://www.tradingview.com/symbols/NASDAQ-GOOGL/" target="_blank" class="text-blue-600 hover:underline">Google 加大自研晶片力道，對 Broadcom 與潛在的聯發科是長期利多。AI 基礎建設的軍備競賽才剛開始。 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a><br><a href="https://www.tradingview.com/symbols/NASDAQ-AVGO/" target="_blank" class="text-blue-600 hover:underline">Broadcom (AVGO) 相關資訊 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <!-- SpaceX -->
+                    <div>
+                        <h3 class="table-title font-bold text-slate-800 mb-4">SpaceX (IPO 題材) - <span class="text-green-600">展望正向</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">市場熱度</td><td class="p-3">市場盛傳 SpaceX 將於 2026 年啟動 IPO，這將是年度最大的資本市場事件。太空資料中心與星鏈計畫持續推升話題熱度。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">中國競爭</td><td class="p-3">中國亦放寬可重複使用火箭企業的 IPO 門檻，顯示中美在商業航太領域的競爭白熱化。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">分析觀點</td><td class="p-3">SpaceX 的上市將重塑航太產業估值。相關供應鏈與概念股有望在 IPO 前夕獲得資金追捧。</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <!-- Micron -->
+                    <div>
+                        <h3 class="table-title font-bold text-slate-800 mb-4">Micron (MU) - <span class="text-green-600">展望正向</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">價格趨勢</td><td class="p-3">FactSet 調查顯示分析師調升目標價至 317.5 美元。現貨價格尚未見頂，HBM 產能緊俏與傳統 DRAM 漲價潮將持續至 2026 年。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">AI 驅動</td><td class="p-3">AI 伺服器對 HBM3e 的需求無底洞，加上邊緣 AI 裝置對記憶體容量的升級，為美光提供強勁護城河。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">分析觀點</td><td class="p-3"><a href="https://www.tradingview.com/symbols/NASDAQ-MU/" target="_blank" class="text-blue-600 hover:underline">記憶體正處於超級循環週期，任何回檔皆是長線佈局良機。 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <!-- Tesla -->
+                    <div>
+                        <h3 class="table-title font-bold text-slate-800 mb-4">Tesla (TSLA) - <span class="text-amber-600">展望中性</span></h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <tbody>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">交車數據</td><td class="p-3">2025 全年交車量年減 18% 至約 150 萬輛，Q4 亦大幅下滑，痛失全球電動車龍頭寶座給比亞迪。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">未來亮點</td><td class="p-3">儘管銷售疲軟，但市場聚焦 2026 年的 Robotaxi 布局與 Optimus 人形機器人進展。知名投資人 (如柯林斯) 警告其估值過高，視為「迷因股」。</td></tr>
+                                    <tr class="border-b"><td class="p-3 font-semibold text-slate-600 w-1/4 align-top">分析觀點</td><td class="p-3"><a href="https://www.tradingview.com/symbols/NASDAQ-TSLA/" target="_blank" class="text-blue-600 hover:underline">基本面短期承壓，股價靠 AI 夢想支撐，波動風險加劇，建議區間操作。 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 11. 未來一週展望 -->
+            <article id="weekly-outlook" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-gray-700 flex items-center"><i class="fa-solid fa-calendar-week mr-3"></i><strong>未來一週展望</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4 structured-analysis">
+                    <ul class="list-disc space-y-2">
+                        <li><span class="font-bold">CES 2026 科技盛宴：</span>下週 1/6~1/9 在拉斯維加斯登場的 CES 展將是重頭戲。黃仁勳、蘇姿豐的演講將定調 2026 年 AI 應用（家居機器人、AI PC）的發展方向，預計將引爆新一波科技股話題。</li>
+                        <li><span class="font-bold">非農數據與降息預期：</span>週五 (1/9) 的非農就業報告將決定 Fed 是否會在 3 月降息。市場目前預期就業市場降溫，若數據意外疲軟，可能引發對經濟衰退的擔憂，但也會鞏固降息預期。</li>
+                        <li><span class="font-bold">地緣政治風險升級：</span>川普對委內瑞拉的軍事行動是最大的不確定因素。若拉美局勢失控或油價飆漲，可能衝擊目前樂觀的市場情緒，避險資產（黃金、美元）可能重獲青睞。</li>
+                    </ul>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+            <!-- 12. 未來一週美國金融行事曆 -->
+            <article id="weekly-calendar" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg scroll-mt-20">
+                <h2 class="font-bold text-slate-600 flex items-center"><i class="fa-solid fa-calendar-alt mr-3"></i><strong>未來一週重點行事曆 (01/05 ~ 01/09)</strong></h2>
+                <div class="mt-4 border-t border-slate-200 pt-4">
+                     <div class="bg-blue-100 border-l-4 border-blue-500 text-blue-700 p-4 mb-6 rounded-md" role="alert">
+                      <p class="font-bold">CES 登場提醒</p>
+                      <p>下週二 (01/06) CES 2026 正式開展，科技巨頭演講可能提前於週一或週二凌晨舉行，留意相關概念股波動。</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-bold text-slate-700">重點經濟事件與數據：</h3>
+                             <div class="overflow-x-auto">
+                                <table class="w-full text-left mt-2">
+                                    <tr class="border-b"><td class="py-2 pr-4 font-semibold w-1/4">週一 (01/05)</td><td class="py-2">韓國總統李在明訪中；<span class="text-sm text-slate-600">科技領袖（黃仁勳、蘇姿豐）CES 展前演講。</span></td></tr>
+                                    <tr class="border-b"><td class="py-2 pr-4 font-semibold">週二 (01/06)</td><td class="py-2"><span class="font-bold">CES 2026 開展</span>；歐元區 12 月 PMI、法國/德國 12 月 CPI。</td></tr>
+                                    <tr class="border-b"><td class="py-2 pr-4 font-semibold">週三 (01/07)</td><td class="py-2"><span class="font-bold">歐元區 12 月 CPI</span>；美國 12 月 ADP 就業人數；JOLTs 職位空缺。</td></tr>
+                                    <tr class="border-b"><td class="py-2 pr-4 font-semibold">週四 (01/08)</td><td class="py-2">美國 10 月批發銷售數據；美國 10 月貿易帳。</td></tr>
+                                    <tr class="border-b"><td class="py-2 pr-4 font-semibold">週五 (01/09)</td><td class="py-2"><span class="font-bold text-red-600">美國 12 月非農就業報告</span>；中國 12 月 CPI；矽谷車展開幕。</td></tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs text-slate-500 mt-6 text-center">© 2026 Eagle Eye Insight Desk — 溯源‧思辨‧啟發</p>
+            </article>
+        </main>
+    </div>
+    <script id="downloadScript">
+     document.getElementById('downloadBtn').addEventListener('click', function() {
+       const dateRange = document.querySelector('.date-range-header').textContent.split('~');
+       const endDateStr = dateRange[1].trim();
+       const [year, month, day] = endDateStr.split('/');
+       // Pad month and day
+       const paddedMonth = month.padStart(2, '0');
+       const paddedDay = day.padStart(2, '0');
+       const dateStr = `${year}${paddedMonth}${paddedDay}`;
+       
+       const cloneDoc = document.documentElement.cloneNode(true);
+       
+       const scriptInClone = cloneDoc.querySelector('#downloadScript');
+       if (scriptInClone) scriptInClone.remove();
+       const btnInClone = cloneDoc.querySelector('#downloadBtn');
+       if (btnInClone) btnInClone.style.display = 'none';
+       const navInClone = cloneDoc.querySelector('.nav-container');
+       if (navInClone) navInClone.style.display = 'flex';
+       
+       const htmlContent = cloneDoc.outerHTML;
+       
+       const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+       const url = URL.createObjectURL(blob);
+       const a = document.createElement('a');
+       a.href = url;
+       a.download = `${dateStr}_Financial_Weekly_Report.html`;
+       document.body.appendChild(a);
+       a.click();
+       document.body.removeChild(a);
+       URL.revokeObjectURL(url);
+     });
+    </script>
+</body>
+</html>
